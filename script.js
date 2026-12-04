@@ -45,6 +45,8 @@
   }
 
   // Mobile menu
+  const siteHeader = document.querySelector(".site-header");
+
   function setMobileMenu(open) {
     if (!menuToggle || !mobileMenu) return;
     menuToggle.setAttribute("aria-expanded", String(open));
@@ -61,6 +63,13 @@
       link.addEventListener("click", () => setMobileMenu(false));
     });
 
+    document.addEventListener("click", (event) => {
+      const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+      if (isOpen && siteHeader && !siteHeader.contains(event.target)) {
+        setMobileMenu(false);
+      }
+    });
+
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape") {
         setMobileMenu(false);
@@ -68,13 +77,41 @@
     });
   }
 
-  // Project filtering
+  // Project filtering & Featured (6) / All (17) toggle
   const filterButtons = document.querySelectorAll(".filter-btn");
   const projectCards = document.querySelectorAll(".project-card");
+  const projectsFooter = document.getElementById("projects-footer");
+  const toggleAllBtn = document.getElementById("toggle-all-projects");
+  let activeFilter = "all";
+  let showAllProjects = false;
+
+  function applyProjectFilter() {
+    projectCards.forEach((card) => {
+      const category = card.getAttribute("data-category");
+      const isFeatured = card.getAttribute("data-featured") === "true";
+      const visible =
+        activeFilter === "all"
+          ? showAllProjects || isFeatured
+          : category === activeFilter;
+
+      card.classList.toggle("is-hidden", !visible);
+      if (visible) {
+        card.classList.add("is-visible");
+      }
+    });
+
+    if (projectsFooter && toggleAllBtn) {
+      projectsFooter.hidden = activeFilter !== "all";
+      toggleAllBtn.setAttribute("aria-expanded", String(showAllProjects));
+      toggleAllBtn.textContent = showAllProjects
+        ? "Show Featured Only (6)"
+        : "Show All 17 Projects";
+    }
+  }
 
   filterButtons.forEach((button) => {
     button.addEventListener("click", () => {
-      const filter = button.getAttribute("data-filter") || "all";
+      activeFilter = button.getAttribute("data-filter") || "all";
 
       filterButtons.forEach((btn) => {
         const isActive = btn === button;
@@ -82,16 +119,18 @@
         btn.setAttribute("aria-selected", String(isActive));
       });
 
-      projectCards.forEach((card) => {
-        const category = card.getAttribute("data-category");
-        const visible = filter === "all" || category === filter;
-        card.classList.toggle("is-hidden", !visible);
-        if (visible) {
-          card.classList.add("is-visible");
-        }
-      });
+      applyProjectFilter();
     });
   });
+
+  if (toggleAllBtn) {
+    toggleAllBtn.addEventListener("click", () => {
+      showAllProjects = !showAllProjects;
+      applyProjectFilter();
+    });
+  }
+
+  applyProjectFilter();
 
   // Copy email buttons
   function copyText(text) {
@@ -164,6 +203,7 @@
   // Reveal on scroll + active nav link
   const revealEls = document.querySelectorAll(".reveal");
   const navLinks = document.querySelectorAll(".nav-link");
+  const mobileLinks = document.querySelectorAll(".mobile-link");
   const sections = document.querySelectorAll("main section[id]");
 
   if ("IntersectionObserver" in window) {
@@ -186,7 +226,7 @@
         entries.forEach((entry) => {
           if (!entry.isIntersecting) return;
           const id = entry.target.getAttribute("id");
-          navLinks.forEach((link) => {
+          [...navLinks, ...mobileLinks].forEach((link) => {
             link.classList.toggle("active", link.getAttribute("href") === `#${id}`);
           });
         });
@@ -201,6 +241,7 @@
 
   // Project Preview Modal
   const modal = document.getElementById("project-modal");
+  const modalDialog = modal ? modal.querySelector(".modal-dialog") : null;
   const modalClose = document.getElementById("modal-close");
   const modalCategory = document.getElementById("modal-category");
   const modalTitle = document.getElementById("modal-title");
@@ -214,6 +255,7 @@
     if (!modal || modal.hidden) return;
     modal.hidden = true;
     document.body.style.overflow = "";
+    document.body.style.paddingRight = "";
     if (lastFocusedEl && typeof lastFocusedEl.focus === "function") {
       lastFocusedEl.focus();
     }
@@ -262,6 +304,10 @@
       }
     }
 
+    const scrollbarWidth = window.innerWidth - document.documentElement.clientWidth;
+    if (scrollbarWidth > 0) {
+      document.body.style.paddingRight = `${scrollbarWidth}px`;
+    }
     modal.hidden = false;
     document.body.style.overflow = "hidden";
     if (modalClose) modalClose.focus();
@@ -288,6 +334,23 @@
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape") {
       closeModal();
+      return;
+    }
+
+    if (event.key === "Tab" && modal && !modal.hidden && modalDialog) {
+      const focusable = modalDialog.querySelectorAll(
+        'a[href], button:not([disabled]), textarea, input, select, [tabindex]:not([tabindex="-1"])'
+      );
+      if (focusable.length === 0) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
     }
   });
 })();

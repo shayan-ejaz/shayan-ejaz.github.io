@@ -9,13 +9,34 @@
     content="Portfolio of Shayan Ejaz — Graphic Designer, Video Editor, AI Image & Video Generation Specialist, and Digital Marketing & Meta Ads Strategist."
   />
 
-  <!-- Open Graph (update URL when deployed) -->
-  <meta property="og:title" content="Shayan Ejaz — Personal Portfolio" />
+  <!-- Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23818cf8'/%3E%3Cstop offset='100%25' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter,Arial,sans-serif' font-weight='700' font-size='26' fill='white'%3ESE%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="canonical" href="https://shayan-ejaz.github.io/" />
+
+  <!-- Open Graph & Social Preview -->
+  <meta property="og:title" content="Shayan Ejaz — AI-Powered Visual Creative &amp; Digital Growth Specialist" />
   <meta
     property="og:description"
-    content="Graphic Design, Video Editing, AI Image & Video Generation, Digital Marketing, Meta Ads, and Operations."
+    content="Graphic Design, Video Editing, AI Image &amp; Video Generation, Meta Ads, Social Media Marketing, Data Analysis &amp; E-Commerce Operations."
   />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shayan-ejaz.github.io/" />
+  <meta property="og:site_name" content="Shayan Ejaz — Portfolio" />
+  <meta property="og:image" content="https://shayan-ejaz.github.io/og-preview.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Shayan Ejaz — AI-Powered Visual Creative &amp; Digital Growth Specialist" />
+  <meta
+    name="twitter:description"
+    content="Graphic Design, Video Editing, AI Image &amp; Video Generation, Meta Ads, Social Media Marketing &amp; Operations."
+  />
+  <meta name="twitter:image" content="https://shayan-ejaz.github.io/og-preview.png" />
 
   <!-- Fonts (falls back cleanly to system fonts if offline) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -50,6 +71,7 @@
         <li><a href="#projects" class="nav-link">Work</a></li>
         <li><a href="#experience" class="nav-link">Focus</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="cv.html" class="nav-link">CV</a></li>
       </ul>
 
       <div class="nav-actions">
@@ -92,6 +114,7 @@
       <a href="#projects" class="mobile-link">Work</a>
       <a href="#experience" class="mobile-link">Focus</a>
       <a href="#contact" class="mobile-link">Contact</a>
+      <a href="cv.html" class="mobile-link">CV / Resume</a>
     </div>
   </header>
 
@@ -118,6 +141,17 @@
             <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <path d="M5 12h14M13 5l7 7-7 7"></path>
             </svg>
+          </a>
+          <a href="cv.html" class="btn btn-secondary">
+            View CV
+          </a>
+          <a href="Shayan-Ejaz-CV.pdf" download="Shayan-Ejaz-CV.pdf" class="btn btn-secondary">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Download CV
           </a>
           <button type="button" class="btn btn-secondary" id="copy-email-hero" data-email="Shayanejaz24@gmail.com">
             <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -161,9 +195,11 @@
             Beyond creative work, I manage Meta Ads, social media channels, campaign data analysis, customer support, and order dispatching — helping brands deliver end-to-end results from first impression to final delivery.
           </p>
           <div class="social-row">
+            <a href="https://wa.me/923244975050" target="_blank" rel="noopener noreferrer" class="chip-link chip-whatsapp">WhatsApp</a>
             <a href="https://github.com/shayan-ejaz" target="_blank" rel="noopener noreferrer" class="chip-link">GitHub</a>
             <a href="https://www.linkedin.com/in/shayan-e-294b552a3" target="_blank" rel="noopener noreferrer" class="chip-link">LinkedIn</a>
             <a href="https://www.instagram.com/shayanejaz_" target="_blank" rel="noopener noreferrer" class="chip-link">Instagram</a>
+            <a href="cv.html" class="chip-link">View CV</a>
           </div>
         </div>
 
@@ -223,6 +259,7 @@
         <article
           class="card project-card reveal"
           data-category="graphic-design"
+          data-featured="true"
           data-deliverables="Primary &amp; secondary logo suite|Brand color palette &amp; typography system|Packaging &amp; stationery mockups|Social media brand guidelines"
         >
           <div class="project-thumb thumb-indigo" aria-hidden="true">
@@ -376,6 +413,7 @@
         <article
           class="card project-card reveal"
           data-category="graphic-design"
+          data-featured="true"
           data-deliverables="1:1 feed posts &amp; 4:5 carousel slide templates|High-contrast hook covers for Meta Ads|Consistent grid aesthetic &amp; safe zones|Editable Canva &amp; PSD source files"
         >
           <div class="project-thumb thumb-rose" aria-hidden="true">
@@ -415,6 +453,7 @@
         <article
           class="card project-card reveal"
           data-category="video-editing"
+          data-featured="true"
           data-deliverables="3-second visual hook &amp; beat-synced pacing|Animated kinetic captions &amp; sound effects|9:16 vertical exports for Reels, TikTok &amp; Shorts|Color-graded master &amp; clean no-text cut"
         >
           <div class="project-thumb thumb-indigo" aria-hidden="true">
@@ -518,6 +557,7 @@
         <article
           class="card project-card reveal"
           data-category="ai-media"
+          data-featured="true"
           data-deliverables="Photorealistic AI studio scenes without physical shoots|Consistent lighting, reflections &amp; product preservation|Seasonal &amp; lifestyle backdrop variations|4K upscaled assets ready for web &amp; Meta Ads"
         >
           <div class="project-thumb thumb-cyan" aria-hidden="true">
@@ -615,6 +655,7 @@
         <article
           class="card project-card reveal"
           data-category="marketing"
+          data-featured="true"
           data-deliverables="Pixel/CAPI event setup &amp; funnel audience structuring|Creative testing matrix (static + video hooks)|Daily budget scaling &amp; CPA/ROAS optimization|Weekly performance breakdown &amp; next-step roadmap"
         >
           <div class="project-thumb thumb-emerald" aria-hidden="true">
@@ -790,6 +831,7 @@
         <article
           class="card project-card reveal"
           data-category="data-ops"
+          data-featured="true"
           data-deliverables="Daily COD &amp; prepaid order verification calls/messages|Courier booking, airway bill generation &amp; tracking updates|Fake/duplicate order filtering to reduce RTO returns|Daily dispatch reconciliation &amp; inventory sync"
         >
           <div class="project-thumb thumb-indigo" aria-hidden="true">
@@ -820,6 +862,12 @@
             </div>
           </div>
         </article>
+      </div>
+
+      <div class="projects-footer" id="projects-footer">
+        <button type="button" class="btn btn-secondary" id="toggle-all-projects" aria-expanded="false">
+          Show All 17 Projects
+        </button>
       </div>
     </section>
 
@@ -908,9 +956,11 @@
           </div>
 
           <div class="social-row">
+            <a href="https://wa.me/923244975050" target="_blank" rel="noopener noreferrer" class="chip-link chip-whatsapp">WhatsApp</a>
             <a href="https://github.com/shayan-ejaz" target="_blank" rel="noopener noreferrer" class="chip-link">GitHub</a>
             <a href="https://www.linkedin.com/in/shayan-e-294b552a3" target="_blank" rel="noopener noreferrer" class="chip-link">LinkedIn</a>
             <a href="https://www.instagram.com/shayanejaz_" target="_blank" rel="noopener noreferrer" class="chip-link">Instagram</a>
+            <a href="cv.html" class="chip-link">View CV</a>
           </div>
         </div>
 
