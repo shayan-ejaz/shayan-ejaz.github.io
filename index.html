@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shayan Ejaz — AI-Powered Visual Creative &amp; Digital Growth Specialist</title>
+  <meta
+    name="description"
+    content="Portfolio of Shayan Ejaz — Graphic Designer, Video Editor, AI Image & Video Generation Specialist, and Digital Marketing & Meta Ads Strategist."
+  />
+
+  <!-- Open Graph (update URL when deployed) -->
+  <meta property="og:title" content="Shayan Ejaz — Personal Portfolio" />
+  <meta
+    property="og:description"
+    content="Graphic Design, Video Editing, AI Image & Video Generation, Digital Marketing, Meta Ads, and Operations."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts (falls back cleanly to system fonts if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Ambient background glow -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">SE</span>
+        <span class="brand-name">Shayan Ejaz</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Work</a></li>
+        <li><a href="#experience" class="nav-link">Focus</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Toggle light/dark theme"
+        >
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-primary nav-cta">Let's Talk</a>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Open navigation menu"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#projects" class="mobile-link">Work</a>
+      <a href="#experience" class="mobile-link">Focus</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-content reveal">
+        <div class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Available for Freelance &amp; Full-Time Roles</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="gradient-text">AI-Powered Visual Creative</span> &amp; Digital Growth Specialist.
+        </h1>
+
+        <p class="hero-subtitle">
+          Hi, I'm <strong>Shayan Ejaz</strong> — blending <strong>Graphic Design</strong>, <strong>Video Editing</strong>, <strong>AI Image &amp; Video Generation</strong>, and <strong>Digital Marketing</strong> to craft thumb-stopping content and measurable campaigns.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            Explore My Work
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7"></path>
+            </svg>
+          </a>
+          <button type="button" class="btn btn-secondary" id="copy-email-hero" data-email="Shayanejaz24@gmail.com">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            Copy Email
+          </button>
+        </div>
+
+        <ul class="hero-meta" aria-label="Core disciplines">
+          <li>
+            <span class="meta-value">Design &amp; Video</span>
+            <span class="meta-label">Brand visuals &amp; motion edits</span>
+          </li>
+          <li>
+            <span class="meta-value">AI Media</span>
+            <span class="meta-label">Image &amp; video generation</span>
+          </li>
+          <li>
+            <span class="meta-value">Growth &amp; Ops</span>
+            <span class="meta-label">Meta Ads, analytics &amp; fulfillment</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- About & Skills -->
+    <section class="section container" id="about">
+      <div class="section-header reveal">
+        <span class="section-kicker">01 / About &amp; Skills</span>
+        <h2 class="section-title">Creative production backed by data and execution.</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="card about-card reveal">
+          <p>
+            I bridge creative storytelling with performance marketing and day-to-day e-commerce operations. From designing scroll-stopping graphics and editing high-retention videos to generating next-gen AI visuals, every asset is built with audience engagement and conversion in mind.
+          </p>
+          <p>
+            Beyond creative work, I manage Meta Ads, social media channels, campaign data analysis, customer support, and order dispatching — helping brands deliver end-to-end results from first impression to final delivery.
+          </p>
+          <div class="social-row">
+            <a href="https://github.com/shayanejaz24-collab" target="_blank" rel="noopener noreferrer" class="chip-link">GitHub</a>
+            <a href="https://www.linkedin.com/in/shayan-e-294b552a3" target="_blank" rel="noopener noreferrer" class="chip-link">LinkedIn</a>
+            <a href="https://www.instagram.com/shayanejaz_" target="_blank" rel="noopener noreferrer" class="chip-link">Instagram</a>
+          </div>
+        </div>
+
+        <div class="skills-grid reveal">
+          <div class="card skill-group">
+            <h3>Creative &amp; AI Production</h3>
+            <div class="tag-list">
+              <span class="tag">Graphic Design</span>
+              <span class="tag">Video Editing</span>
+              <span class="tag">AI Image Generation</span>
+              <span class="tag">AI Video Generation</span>
+            </div>
+          </div>
+
+          <div class="card skill-group">
+            <h3>Digital Marketing &amp; Analytics</h3>
+            <div class="tag-list">
+              <span class="tag">Digital Marketing</span>
+              <span class="tag">Meta Ads</span>
+              <span class="tag">Social Media Management</span>
+              <span class="tag">Social Media Marketing</span>
+              <span class="tag">Data Analysis</span>
+            </div>
+          </div>
+
+          <div class="card skill-group">
+            <h3>Operations &amp; Client Success</h3>
+            <div class="tag-list">
+              <span class="tag">Customer Support</span>
+              <span class="tag">Order Dispatching</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects / Showcase -->
+    <section class="section container" id="projects">
+      <div class="section-header row-between reveal">
+        <div>
+          <span class="section-kicker">02 / Portfolio Projects</span>
+          <h2 class="section-title">Featured Projects</h2>
+        </div>
+
+        <div class="filter-group" role="tablist" aria-label="Filter projects by skill">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (17)</button>
+          <button type="button" class="filter-btn" data-filter="graphic-design" role="tab" aria-selected="false">Graphic Design</button>
+          <button type="button" class="filter-btn" data-filter="video-editing" role="tab" aria-selected="false">Video Editing</button>
+          <button type="button" class="filter-btn" data-filter="ai-media" role="tab" aria-selected="false">AI Media</button>
+          <button type="button" class="filter-btn" data-filter="marketing" role="tab" aria-selected="false">Marketing &amp; Meta Ads</button>
+          <button type="button" class="filter-btn" data-filter="data-ops" role="tab" aria-selected="false">Data &amp; Ops</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <!-- 1. Brand Identity Kit -->
+        <article
+          class="card project-card reveal"
+          data-category="graphic-design"
+          data-deliverables="Primary &amp; secondary logo suite|Brand color palette &amp; typography system|Packaging &amp; stationery mockups|Social media brand guidelines"
+        >
+          <div class="project-thumb thumb-indigo" aria-hidden="true">
+            <div class="thumb-badge">Brand Identity Kit</div>
+            <div class="mock-brand-kit">
+              <div class="mock-brand-left">
+                <span class="mock-monogram">L</span>
+                <span class="mock-type-aa">Aa</span>
+              </div>
+              <div class="mock-swatches">
+                <span class="swatch s-1"></span>
+                <span class="swatch s-2"></span>
+                <span class="swatch s-3"></span>
+                <span class="swatch s-4"></span>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Lumina Studio — Brand Identity Kit</h3>
+            <p>
+              Complete visual identity system featuring custom monogram, typography hierarchy, color tokens, and packaging guidelines for a modern skincare label.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Graphic Design</span>
+              <span class="tag">Brand Identity</span>
+              <span class="tag">Illustrator</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="text-link link-btn preview-trigger">View Preview &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Logos -->
+        <article
+          class="card project-card reveal"
+          data-category="graphic-design"
+          data-deliverables="3 original geometric &amp; monogram concepts|Monochrome &amp; full-color vector variations|Favicon &amp; social avatar exports|Print &amp; digital usage specs"
+        >
+          <div class="project-thumb thumb-violet" aria-hidden="true">
+            <div class="thumb-badge">Logo Design</div>
+            <div class="mock-logos-row">
+              <div class="mock-logo-tile">
+                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <polygon points="16,4 28,26 4,26"></polygon>
+                  <circle cx="16" cy="19" r="3"></circle>
+                </svg>
+                <span>APEX</span>
+              </div>
+              <div class="mock-logo-tile">
+                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <rect x="6" y="6" width="12" height="12" rx="3"></rect>
+                  <rect x="14" y="14" width="12" height="12" rx="3"></rect>
+                </svg>
+                <span>KINETIX</span>
+              </div>
+              <div class="mock-logo-tile">
+                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <circle cx="16" cy="16" r="10"></circle>
+                  <path d="M10 16h12M16 10v12"></path>
+                </svg>
+                <span>NOVA</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Minimalist Logo Collection</h3>
+            <p>
+              Versatile vector brand marks and geometric wordmarks crafted for crisp scalability across app icons, merchandise, and print collateral.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Logo Design</span>
+              <span class="tag">Vector Graphics</span>
+              <span class="tag">Illustrator</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="text-link link-btn preview-trigger">View Preview &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Flyers -->
+        <article
+          class="card project-card reveal"
+          data-category="graphic-design"
+          data-deliverables="A4 &amp; A5 CMYK print-ready flyer layouts|Digital WhatsApp &amp; story flyer adaptations|Bold typographic hierarchy &amp; QR block|High-resolution PDF &amp; PNG exports"
+        >
+          <div class="project-thumb thumb-amber" aria-hidden="true">
+            <div class="thumb-badge">Flyers</div>
+            <div class="mock-flyer">
+              <div class="mock-flyer-sheet">
+                <span class="flyer-pill">SUMMER DROP</span>
+                <span class="flyer-title">LIVE DESIGN EXPO</span>
+                <span class="flyer-sub">FRI &bull; 7 PM &bull; MAIN HALL</span>
+                <span class="flyer-cta">BOOK PASS</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Event &amp; Promotional Flyer Series</h3>
+            <p>
+              Print-ready and digital promotional flyers built around bold typographic hierarchy, clear event details, and scannable call-to-action blocks.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Flyer Design</span>
+              <span class="tag">Print Layout</span>
+              <span class="tag">Photoshop</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="text-link link-btn preview-trigger">View Preview &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Product Banners -->
+        <article
+          class="card project-card reveal"
+          data-category="graphic-design"
+          data-deliverables="Desktop &amp; mobile e-commerce hero banners|Seasonal flash-sale promotional strips|Clean product lighting &amp; shadow compositing|Web-optimized WebP &amp; PNG assets"
+        >
+          <div class="project-thumb thumb-cyan" aria-hidden="true">
+            <div class="thumb-badge">Product Banners</div>
+            <div class="mock-banner">
+              <div class="mock-banner-copy">
+                <span class="banner-tag">LIMITED EDITION</span>
+                <span class="banner-head">PRO AUDIO X2</span>
+                <span class="banner-btn">SHOP NOW</span>
+              </div>
+              <div class="mock-banner-product">
+                <span class="product-ring"></span>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>E-Commerce Product Banners</h3>
+            <p>
+              Conversion-focused hero banners and storefront promo strips engineered for online shops, product launches, and seasonal campaigns.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Product Banners</span>
+              <span class="tag">E-Commerce</span>
+              <span class="tag">Photoshop</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="text-link link-btn preview-trigger">View Preview &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Social Posts -->
+        <article
+          class="card project-card reveal"
+          data-category="graphic-design"
+          data-deliverables="1:1 feed posts &amp; 4:5 carousel slide templates|High-contrast hook covers for Meta Ads|Consistent grid aesthetic &amp; safe zones|Editable Canva &amp; PSD source files"
+        >
+          <div class="project-thumb thumb-rose" aria-hidden="true">
+            <div class="thumb-badge">Social Posts</div>
+            <div class="mock-social-grid">
+              <div class="mock-post">
+                <span class="post-kicker">TIP 01</span>
+                <span class="post-bar"></span>
+              </div>
+              <div class="mock-post highlight">
+                <span class="post-kicker">50% OFF</span>
+                <span class="post-bar"></span>
+              </div>
+              <div class="mock-post">
+                <span class="post-kicker">SWIPE &rarr;</span>
+                <span class="post-bar"></span>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Social Media Post &amp; Carousel Pack</h3>
+            <p>
+              Scroll-stopping Instagram posts, multi-slide educational carousels, and static ad creatives designed to boost engagement and click-throughs.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Social Posts</span>
+              <span class="tag">Carousels</span>
+              <span class="tag">Canva &amp; PSD</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="text-link link-btn preview-trigger">View Preview &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Video Editing: Short-Form Reels -->
+        <article
+          class="card project-card reveal"
+          data-category="video-editing"
+          data-deliverables="3-second visual hook &amp; beat-synced pacing|Animated kinetic captions &amp; sound effects|9:16 vertical exports for Reels, TikTok &amp; Shorts|Color-graded master &amp; clean no-text cut"
+        >
+          <div class="project-thumb thumb-indigo" aria-hidden="true">
+            <div class="thumb-badge">Video Editing &bull; Reels</div>
+            <div class="mock-timeline">
+              <div class="timeline-head">
+                <span>00:14 / 00:30</span>
+                <span class="rec-dot">9:16 REEL</span>
+              </div>
+              <div class="timeline-tracks">
+                <span class="track track-v1">V1 &bull; Hook Cut</span>
+                <span class="track track-v2">FX &bull; Captions</span>
+                <span class="track track-a1">A1 &bull; Beat Sync</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Viral Reels &amp; Short-Form Edits</h3>
+            <p>
+              High-retention vertical video edits with kinetic captions, crisp sound design, and rapid pacing built to maximize watch time on Reels and TikTok.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Video Editing</span>
+              <span class="tag">Premiere Pro</span>
+              <span class="tag">CapCut / AE</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="text-link link-btn preview-trigger">View Preview &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. Video Editing: Meta Video Ads -->
+        <article
+          class="card project-card reveal"
+          data-category="video-editing"
+          data-deliverables="3 hook variations for A/B ad testing|UGC &amp; product demo motion overlays|Bold offer callout lower-thirds &amp; end-card CTA|1:1, 4:5 &amp; 9:16 Meta placement crops"
+        >
+          <div class="project-thumb thumb-rose" aria-hidden="true">
+            <div class="thumb-badge">Video Editing &bull; Ads</div>
+            <div class="mock-player">
+              <div class="player-screen">
+                <span class="play-triangle"></span>
+                <span class="player-pill">HOOK A &bull; 3.4s</span>
+              </div>
+              <div class="player-bar"><span class="player-progress"></span></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>High-Converting Meta Video Ads</h3>
+            <p>
+              Direct-response product ad edits featuring modular scroll-stop hooks, benefit callouts, and conversion-focused end cards for paid social campaigns.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Video Ads</span>
+              <span class="tag">Motion Graphics</span>
+              <span class="tag">A/B Hooks</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="text-link link-btn preview-trigger">View Preview &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8. Video Editing: YouTube Long-Form -->
+        <article
+          class="card project-card reveal"
+          data-category="video-editing"
+          data-deliverables="Narrative pacing &amp; A-roll cleanup|Custom B-roll, screen callouts &amp; transitions|Cinematic LUT color grading &amp; audio mastering|Chapter markers &amp; matching YouTube thumbnail"
+        >
+          <div class="project-thumb thumb-amber" aria-hidden="true">
+            <div class="thumb-badge">Video Editing &bull; YouTube</div>
+            <div class="mock-timeline">
+              <div class="timeline-head">
+                <span>16:9 &bull; 4K 60FPS</span>
+                <span>08:42</span>
+              </div>
+              <div class="timeline-tracks">
+                <span class="track track-v1">A-Roll + Color LUT</span>
+                <span class="track track-v2">B-Roll &amp; Graphics</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>YouTube Storytelling &amp; Brand Cut</h3>
+            <p>
+              Long-form brand documentaries and creator episodes edited with seamless B-roll, clean audio leveling, and cohesive color grading.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Long-Form</span>
+              <span class="tag">Color Grading</span>
+              <span class="tag">Sound Design</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="text-link link-btn preview-trigger">View Preview &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 9. AI Media: AI Product Photography -->
+        <article
+          class="card project-card reveal"
+          data-category="ai-media"
+          data-deliverables="Photorealistic AI studio scenes without physical shoots|Consistent lighting, reflections &amp; product preservation|Seasonal &amp; lifestyle backdrop variations|4K upscaled assets ready for web &amp; Meta Ads"
+        >
+          <div class="project-thumb thumb-cyan" aria-hidden="true">
+            <div class="thumb-badge">AI Image Generation</div>
+            <div class="mock-ai-node">
+              <span class="ai-prompt">&gt; studio marble plinth, soft rim light...</span>
+              <div class="ai-outputs">
+                <span class="ai-frame">V1</span>
+                <span class="ai-frame active">V2 &check;</span>
+                <span class="ai-frame">V3</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>AI Studio Product Photography</h3>
+            <p>
+              Photorealistic AI-generated product environments and lifestyle scenes that replace costly studio shoots for e-commerce brands.
+            </p>
+            <div class="tag-list">
+              <span class="tag">AI Image Gen</span>
+              <span class="tag">Prompt Engineering</span>
+              <span class="tag">Compositing</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="text-link link-btn preview-trigger">View Preview &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 10. AI Media: AI Video Generation -->
+        <article
+          class="card project-card reveal"
+          data-category="ai-media"
+          data-deliverables="Prompt-to-video concept commercials &amp; motion shots|AI voiceover &amp; soundscape synchronization|Upscaled smooth-frame sequences|Rapid creative prototyping for pitch decks"
+        >
+          <div class="project-thumb thumb-violet" aria-hidden="true">
+            <div class="thumb-badge">AI Video Generation</div>
+            <div class="mock-ai-node">
+              <span class="ai-prompt">&gt; camera push-in, neon rain, 24fps...</span>
+              <div class="ai-motion-bar">
+                <span class="motion-pill">IMAGE &rarr; VIDEO</span>
+                <span class="motion-status">RENDERED</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Generative AI Commercial Reel</h3>
+            <p>
+              AI-generated video commercials and surreal product motion sequences combining generative video tools with professional post-production editing.
+            </p>
+            <div class="tag-list">
+              <span class="tag">AI Video Gen</span>
+              <span class="tag">Storyboarding</span>
+              <span class="tag">Post-Production</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="text-link link-btn preview-trigger">View Preview &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 11. AI Media: AI Brand Lookbook -->
+        <article
+          class="card project-card reveal"
+          data-category="ai-media"
+          data-deliverables="Style-consistent AI brand character &amp; wardrobe series|20+ cohesive campaign visuals across placements|Custom color &amp; texture matching|Ad-ready aspect ratios (1:1, 4:5, 9:16)"
+        >
+          <div class="project-thumb thumb-indigo" aria-hidden="true">
+            <div class="thumb-badge">AI Campaign Suite</div>
+            <div class="mock-ai-node">
+              <span class="ai-prompt">&gt; seed locked &bull; editorial fashion lookbook</span>
+              <div class="ai-outputs">
+                <span class="ai-frame active">LOOK 01</span>
+                <span class="ai-frame active">LOOK 02</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Consistent AI Brand Lookbook</h3>
+            <p>
+              Cohesive multi-shot AI editorial lookbook maintaining unified lighting, models, and brand palette across an entire seasonal launch.
+            </p>
+            <div class="tag-list">
+              <span class="tag">AI Specialist</span>
+              <span class="tag">Art Direction</span>
+              <span class="tag">Campaign Kit</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="text-link link-btn preview-trigger">View Preview &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 12. Marketing: Meta Ads Campaign -->
+        <article
+          class="card project-card reveal"
+          data-category="marketing"
+          data-deliverables="Pixel/CAPI event setup &amp; funnel audience structuring|Creative testing matrix (static + video hooks)|Daily budget scaling &amp; CPA/ROAS optimization|Weekly performance breakdown &amp; next-step roadmap"
+        >
+          <div class="project-thumb thumb-emerald" aria-hidden="true">
+            <div class="thumb-badge">Meta Ads</div>
+            <div class="mock-metrics">
+              <div class="metric-box">
+                <span class="metric-num">4.2x</span>
+                <span class="metric-lbl">ROAS</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">2.8%</span>
+                <span class="metric-lbl">CTR</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">-31%</span>
+                <span class="metric-lbl">CPA</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Meta Ads Full-Funnel Scaling</h3>
+            <p>
+              Structured Facebook &amp; Instagram ad campaigns pairing creative testing matrices with retargeting funnels to lower CPA and scale profitable orders.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Meta Ads</span>
+              <span class="tag">Retargeting</span>
+              <span class="tag">ROAS Scaling</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="text-link link-btn preview-trigger">View Preview &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 13. Marketing: Social Media Management -->
+        <article
+          class="card project-card reveal"
+          data-category="marketing"
+          data-deliverables="30-day content calendar &amp; pillar strategy|Hashtag, SEO caption &amp; posting-time optimization|Daily story engagement &amp; DM community management|Monthly reach &amp; follower growth report"
+        >
+          <div class="project-thumb thumb-rose" aria-hidden="true">
+            <div class="thumb-badge">Social Media Mgmt</div>
+            <div class="mock-metrics">
+              <div class="metric-box">
+                <span class="metric-num">+145%</span>
+                <span class="metric-lbl">REACH</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">30d</span>
+                <span class="metric-lbl">CALENDAR</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">4.9%</span>
+                <span class="metric-lbl">ENGAGEMENT</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Social Media Growth &amp; Management</h3>
+            <p>
+              End-to-end content calendars, reel publishing, copywriting, and active audience engagement that turn brand profiles into steady organic traffic engines.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Social Media</span>
+              <span class="tag">Content Strategy</span>
+              <span class="tag">Community</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="text-link link-btn preview-trigger">View Preview &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 14. Marketing: Digital Marketing Launch -->
+        <article
+          class="card project-card reveal"
+          data-category="marketing"
+          data-deliverables="Pre-launch teaser sequence &amp; offer positioning|Paid + organic social traffic coordination|Landing page conversion audit &amp; UTM tracking|Post-launch retention &amp; remarketing flow"
+        >
+          <div class="project-thumb thumb-amber" aria-hidden="true">
+            <div class="thumb-badge">Digital Marketing</div>
+            <div class="mock-funnel">
+              <span class="funnel-step w-100">AWARENESS &bull; REELS &amp; ADS</span>
+              <span class="funnel-step w-75">CONSIDERATION &bull; OFFER PAGE</span>
+              <span class="funnel-step w-50 accent">CONVERSION &bull; ORDERS</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Omnichannel Product Launch Campaign</h3>
+            <p>
+              Coordinated digital marketing launch aligning paid Meta traffic, organic social buzz, and landing page messaging to drive launch-week sales.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Digital Marketing</span>
+              <span class="tag">Funnels</span>
+              <span class="tag">Campaign Strategy</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="text-link link-btn preview-trigger">View Preview &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 15. Data & Ops: Data Analysis -->
+        <article
+          class="card project-card reveal"
+          data-category="data-ops"
+          data-deliverables="Weekly ad spend, ROAS &amp; SKU margin tracking|Winning creative &amp; drop-off point identification|Automated spreadsheet KPI dashboards|Actionable recommendations for ad &amp; stock decisions"
+        >
+          <div class="project-thumb thumb-cyan" aria-hidden="true">
+            <div class="thumb-badge">Data Analysis</div>
+            <div class="mock-chart">
+              <span class="chart-bar h-35"></span>
+              <span class="chart-bar h-55"></span>
+              <span class="chart-bar h-45"></span>
+              <span class="chart-bar h-80"></span>
+              <span class="chart-bar h-95 active"></span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Campaign &amp; Sales Data Analysis</h3>
+            <p>
+              Structured reporting dashboards connecting Meta Ads performance, SKU conversion rates, and return trends to guide smarter budget allocation.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Data Analysis</span>
+              <span class="tag">KPI Reporting</span>
+              <span class="tag">Sheets / Excel</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="text-link link-btn preview-trigger">View Preview &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 16. Data & Ops: Customer Support -->
+        <article
+          class="card project-card reveal"
+          data-category="data-ops"
+          data-deliverables="Fast DM, WhatsApp &amp; email ticket resolution|FAQ macros &amp; pre-purchase objection handling|Order confirmation &amp; delivery issue follow-ups|High customer satisfaction &amp; repeat-buyer retention"
+        >
+          <div class="project-thumb thumb-emerald" aria-hidden="true">
+            <div class="thumb-badge">Customer Support</div>
+            <div class="mock-ops-card">
+              <div class="ops-row">
+                <span>&bull; Avg Response</span>
+                <strong>&lt; 5 min</strong>
+              </div>
+              <div class="ops-row">
+                <span>&bull; Resolution Rate</span>
+                <strong>98.4%</strong>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Omnichannel Customer Support System</h3>
+            <p>
+              Responsive pre-sales and post-purchase support across WhatsApp, Instagram DMs, and email — turning inquiries into confirmed orders and loyal buyers.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Customer Support</span>
+              <span class="tag">WhatsApp / DMs</span>
+              <span class="tag">Retention</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="text-link link-btn preview-trigger">View Preview &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 17. Data & Ops: Order Dispatching -->
+        <article
+          class="card project-card reveal"
+          data-category="data-ops"
+          data-deliverables="Daily COD &amp; prepaid order verification calls/messages|Courier booking, airway bill generation &amp; tracking updates|Fake/duplicate order filtering to reduce RTO returns|Daily dispatch reconciliation &amp; inventory sync"
+        >
+          <div class="project-thumb thumb-indigo" aria-hidden="true">
+            <div class="thumb-badge">Order Dispatching</div>
+            <div class="mock-ops-card">
+              <div class="ops-row">
+                <span>#ORD-4821 &bull; Verified</span>
+                <span class="ops-pill">DISPATCHED</span>
+              </div>
+              <div class="ops-row">
+                <span>#ORD-4822 &bull; Packed</span>
+                <span class="ops-pill ready">IN TRANSIT</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>E-Commerce Order Dispatching Workflow</h3>
+            <p>
+              End-to-end order verification, courier booking, tracking coordination, and return-to-origin (RTO) reduction for high-volume online stores.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Order Dispatching</span>
+              <span class="tag">COD Verification</span>
+              <span class="tag">Fulfillment Ops</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="text-link link-btn preview-trigger">View Preview &rarr;</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Focus Areas / Workflow -->
+    <section class="section container" id="experience">
+      <div class="section-header reveal">
+        <span class="section-kicker">03 / How I Work</span>
+        <h2 class="section-title">End-to-End Creative &amp; Growth Workflow</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="card timeline-card">
+            <div class="timeline-top">
+              <div>
+                <h3>Graphic Design, Video Editing &amp; AI Generation</h3>
+                <p class="timeline-org">Visual Production</p>
+              </div>
+              <span class="timeline-date">Step 01</span>
+            </div>
+            <p>
+              Crafting scroll-stopping static designs, dynamic video edits, and custom AI-generated images and videos tailored to your brand voice.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="card timeline-card">
+            <div class="timeline-top">
+              <div>
+                <h3>Digital Marketing, Meta Ads &amp; Data Analysis</h3>
+                <p class="timeline-org">Audience &amp; Performance</p>
+              </div>
+              <span class="timeline-date">Step 02</span>
+            </div>
+            <p>
+              Managing social media channels, launching targeted Meta Ads campaigns, and analyzing metrics to double down on top-performing creatives.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="card timeline-card">
+            <div class="timeline-top">
+              <div>
+                <h3>Customer Support &amp; Order Dispatching</h3>
+                <p class="timeline-org">Fulfillment &amp; Retention</p>
+              </div>
+              <span class="timeline-date">Step 03</span>
+            </div>
+            <p>
+              Closing the loop with fast, empathetic customer support and accurate order dispatching so ad-driven demand turns into happy repeat buyers.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section container" id="contact">
+      <div class="card contact-shell reveal">
+        <div class="contact-info">
+          <span class="section-kicker">04 / Contact</span>
+          <h2 class="section-title">Let's create &amp; grow your brand.</h2>
+          <p>
+            Looking for a creative partner across design, video, AI visuals, Meta Ads, or e-commerce operations? Reach out directly via email, phone, or social links.
+          </p>
+
+          <div class="contact-methods">
+            <div class="contact-direct">
+              <span class="mono-email">Shayanejaz24@gmail.com</span>
+              <button type="button" class="btn btn-sm btn-secondary" id="copy-email-contact" data-email="Shayanejaz24@gmail.com">
+                Copy
+              </button>
+            </div>
+
+            <div class="contact-direct">
+              <a href="tel:+923244975050" class="mono-email">+92 324 4975050</a>
+              <button type="button" class="btn btn-sm btn-secondary" id="copy-phone-contact" data-copy="+92 324 4975050" data-label="phone number">
+                Copy
+              </button>
+            </div>
+          </div>
+
+          <div class="social-row">
+            <a href="https://github.com/shayanejaz24-collab" target="_blank" rel="noopener noreferrer" class="chip-link">GitHub</a>
+            <a href="https://www.linkedin.com/in/shayan-e-294b552a3" target="_blank" rel="noopener noreferrer" class="chip-link">LinkedIn</a>
+            <a href="https://www.instagram.com/shayanejaz_" target="_blank" rel="noopener noreferrer" class="chip-link">Instagram</a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about your project or role..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-note" id="form-status" role="status" aria-live="polite">
+            Opens your default email client addressed to Shayanejaz24@gmail.com.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>&copy; <span id="year">2026</span> Shayan Ejaz. All rights reserved.</p>
+    <a href="#top" class="text-link">Back to top &uarr;</a>
+  </footer>
+
+  <!-- Project Preview Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div class="card modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <div>
+          <span class="section-kicker" id="modal-category">Graphic Design</span>
+          <h3 id="modal-title">Project Title</h3>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Close project preview">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-stage" id="modal-stage"></div>
+      <p class="modal-desc" id="modal-desc"></p>
+      <div class="modal-deliverables">
+        <h4>Key Deliverables</h4>
+        <ul id="modal-list"></ul>
+      </div>
+      <div class="tag-list" id="modal-tags"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
