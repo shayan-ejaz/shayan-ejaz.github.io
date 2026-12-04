@@ -77,41 +77,13 @@
     });
   }
 
-  // Project filtering & Featured (6) / All (17) toggle
+  // Project filtering
   const filterButtons = document.querySelectorAll(".filter-btn");
   const projectCards = document.querySelectorAll(".project-card");
-  const projectsFooter = document.getElementById("projects-footer");
-  const toggleAllBtn = document.getElementById("toggle-all-projects");
-  let activeFilter = "all";
-  let showAllProjects = false;
-
-  function applyProjectFilter() {
-    projectCards.forEach((card) => {
-      const category = card.getAttribute("data-category");
-      const isFeatured = card.getAttribute("data-featured") === "true";
-      const visible =
-        activeFilter === "all"
-          ? showAllProjects || isFeatured
-          : category === activeFilter;
-
-      card.classList.toggle("is-hidden", !visible);
-      if (visible) {
-        card.classList.add("is-visible");
-      }
-    });
-
-    if (projectsFooter && toggleAllBtn) {
-      projectsFooter.hidden = activeFilter !== "all";
-      toggleAllBtn.setAttribute("aria-expanded", String(showAllProjects));
-      toggleAllBtn.textContent = showAllProjects
-        ? "Show Featured Only (6)"
-        : "Show All 17 Projects";
-    }
-  }
 
   filterButtons.forEach((button) => {
     button.addEventListener("click", () => {
-      activeFilter = button.getAttribute("data-filter") || "all";
+      const filter = button.getAttribute("data-filter") || "all";
 
       filterButtons.forEach((btn) => {
         const isActive = btn === button;
@@ -119,18 +91,16 @@
         btn.setAttribute("aria-selected", String(isActive));
       });
 
-      applyProjectFilter();
+      projectCards.forEach((card) => {
+        const category = card.getAttribute("data-category");
+        const visible = filter === "all" || category === filter;
+        card.classList.toggle("is-hidden", !visible);
+        if (visible) {
+          card.classList.add("is-visible");
+        }
+      });
     });
   });
-
-  if (toggleAllBtn) {
-    toggleAllBtn.addEventListener("click", () => {
-      showAllProjects = !showAllProjects;
-      applyProjectFilter();
-    });
-  }
-
-  applyProjectFilter();
 
   // Copy email buttons
   function copyText(text) {
