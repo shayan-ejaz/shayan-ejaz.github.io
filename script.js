@@ -135,39 +135,68 @@
     });
   });
 
-  // Contact form (client-side validation + mailto fallback)
+  // Contact form (Email + WhatsApp inquiry options)
   const contactForm = document.getElementById("contact-form");
+  const sendWhatsappBtn = document.getElementById("send-whatsapp-btn");
   const formStatus = document.getElementById("form-status");
   const recipientEmail = "Shayanejaz24@gmail.com";
+  const whatsappNumber = "923244975050";
+
+  function readValidatedInquiry() {
+    if (!contactForm || !formStatus) return null;
+    const formData = new FormData(contactForm);
+    const name = String(formData.get("name") || "").trim();
+    const email = String(formData.get("email") || "").trim();
+    const service = String(formData.get("service") || "General Inquiry").trim();
+    const message = String(formData.get("message") || "").trim();
+
+    if (!name || !email || !message) {
+      formStatus.textContent = "Please fill in your name, email, and message.";
+      formStatus.className = "form-note is-error";
+      return null;
+    }
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      formStatus.textContent = "Please enter a valid email address.";
+      formStatus.className = "form-note is-error";
+      return null;
+    }
+
+    return { name, email, service, message };
+  }
 
   if (contactForm && formStatus) {
     contactForm.addEventListener("submit", (event) => {
       event.preventDefault();
-      const formData = new FormData(contactForm);
-      const name = String(formData.get("name") || "").trim();
-      const email = String(formData.get("email") || "").trim();
-      const message = String(formData.get("message") || "").trim();
+      const inquiry = readValidatedInquiry();
+      if (!inquiry) return;
 
-      if (!name || !email || !message) {
-        formStatus.textContent = "Please fill in your name, email, and message.";
-        formStatus.className = "form-note is-error";
-        return;
-      }
-
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        formStatus.textContent = "Please enter a valid email address.";
-        formStatus.className = "form-note is-error";
-        return;
-      }
-
-      const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
-      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+      const subject = encodeURIComponent(`[${inquiry.service}] Inquiry from ${inquiry.name}`);
+      const body = encodeURIComponent(
+        `Service: ${inquiry.service}\nName: ${inquiry.name}\nEmail: ${inquiry.email}\n\n${inquiry.message}`
+      );
       window.location.href = `mailto:${recipientEmail}?subject=${subject}&body=${body}`;
 
       formStatus.textContent = "Opening your email client with your message ready.";
       formStatus.className = "form-note is-success";
       contactForm.reset();
     });
+
+    if (sendWhatsappBtn) {
+      sendWhatsappBtn.addEventListener("click", () => {
+        const inquiry = readValidatedInquiry();
+        if (!inquiry) return;
+
+        const text = encodeURIComponent(
+          `Hi Shayan, I'm ${inquiry.name} (${inquiry.email}).\nService: ${inquiry.service}\n\n${inquiry.message}`
+        );
+        window.open(`https://wa.me/${whatsappNumber}?text=${text}`, "_blank", "noopener,noreferrer");
+
+        formStatus.textContent = "Opening WhatsApp with your inquiry ready.";
+        formStatus.className = "form-note is-success";
+        contactForm.reset();
+      });
+    }
   }
 
   // Reveal on scroll + active nav link

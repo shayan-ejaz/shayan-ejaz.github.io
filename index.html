@@ -647,12 +647,25 @@
             <input id="email" name="email" type="email" placeholder="you@example.com" required />
           </div>
           <div class="field">
+            <label for="service">Service Needed</label>
+            <select id="service" name="service">
+              <option value="Graphic Design">Graphic Design</option>
+              <option value="Video Editing">Video Editing</option>
+              <option value="AI Image & Video Generation">AI Image &amp; Video Generation</option>
+              <option value="Meta Ads & Digital Marketing">Meta Ads &amp; Digital Marketing</option>
+              <option value="Full Creative + Marketing Package">Full Creative + Marketing Package</option>
+            </select>
+          </div>
+          <div class="field">
             <label for="message">Message</label>
             <textarea id="message" name="message" rows="4" placeholder="Tell me about your project or role..." required></textarea>
           </div>
-          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Send via Email</button>
+            <button type="button" class="btn btn-secondary" id="send-whatsapp-btn">Send on WhatsApp</button>
+          </div>
           <p class="form-note" id="form-status" role="status" aria-live="polite">
-            Opens your default email client addressed to Shayanejaz24@gmail.com.
+            Choose Email or WhatsApp to send your inquiry directly.
           </p>
         </form>
       </div>
