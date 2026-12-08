@@ -248,6 +248,8 @@
   const modalDesc = document.getElementById("modal-desc");
   const modalList = document.getElementById("modal-list");
   const modalTags = document.getElementById("modal-tags");
+  const modalActions = document.getElementById("modal-actions");
+  const modalExternal = document.getElementById("modal-external");
   let lastFocusedEl = null;
 
   function closeModal() {
@@ -300,6 +302,18 @@
       modalTags.replaceChildren();
       if (tags) {
         modalTags.appendChild(tags.cloneNode(true));
+      }
+    }
+
+    const externalUrl = card.getAttribute("data-external-url");
+    const externalLabel = card.getAttribute("data-external-label") || "Open Project";
+    if (modalActions && modalExternal) {
+      if (externalUrl) {
+        modalExternal.href = externalUrl;
+        modalExternal.textContent = `${externalLabel} \u2197`;
+        modalActions.hidden = false;
+      } else {
+        modalActions.hidden = true;
       }
     }
 
